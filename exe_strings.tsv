@@ -39,13 +39,13 @@ va	sink	refs	english	japanese
 0x5b4434	message	1	You are surrounded by a Cloak of Blades.	刃の外套に包まれている。
 0x5b4460	message	1	You are surrounded by a Cloak of the Arcane.	秘術の外套に包まれている。
 0x5b4490	message	1	You are surrounded by a Cloak of Bolts.	稲妻の外套に包まれている。
-0x5b44b8	message	2	  (You can only have one Cloak and one Ward around your group at one time.)	  （パーティーを包む外套と守護は、同時にそれぞれ1つまでしか持てません。）
-0x5b4504	message	2	Your Ward of Thoughts fades away.	思考の守護が消え去った。
-0x5b4528	message	2	Your Ward of Steel fades away.	鋼鉄の守護が消え去った。
-0x5b4548	message	2	Your Ward of Elements fades away.	元素の守護が消え去った。
-0x5b456c	message	1	You are surrounded by a Ward of Thoughts.	思考の守護に包まれている。
-0x5b4598	message	1	You are surrounded by a Ward of Steel.	鋼鉄の守護に包まれている。
-0x5b45c0	message	1	You are surrounded by a Ward of Elements.	元素の守護に包まれている。
+0x5b44b8	message	2	  (You can only have one Cloak and one Ward around your group at one time.)	  （パーティーを包む外套と結界は、同時にそれぞれ1つまでしか持てません。）
+0x5b4504	message	2	Your Ward of Thoughts fades away.	思考の結界が消え去った。
+0x5b4528	message	2	Your Ward of Steel fades away.	鋼鉄の結界が消え去った。
+0x5b4548	message	2	Your Ward of Elements fades away.	元素の結界が消え去った。
+0x5b456c	message	1	You are surrounded by a Ward of Thoughts.	思考の結界に包まれている。
+0x5b4598	message	1	You are surrounded by a Ward of Steel.	鋼鉄の結界に包まれている。
+0x5b45c0	message	1	You are surrounded by a Ward of Elements.	元素の結界に包まれている。
 0x5b45ec	?	1	You have discovered: 	発見: 
 0x5b4604	message	1	  (You can see all discovered locations on the World Map.)	  （発見した場所はすべて世界地図で見られます。）
 0x5b4640	message	2	Error! Couldn't place party when entering zone.	
@@ -314,13 +314,13 @@ va	sink	refs	english	japanese
 0x5b75bc	0x40cf00,draw,sprintf	1	Special Encounter	特別な遭遇
 0x5b75d0	internal	2	%d. %s	
 0x5b75d8	sprintf	1	Record   You have %d coins.	記録   所持金：%dゴールド
-0x5b75f4	?	4	No quests are currently available at this job board.	この求人掲示板には、現在受けられるクエストがない。
+0x5b75f4	?	4	No quests are currently available at this job board.	この依頼掲示板には、現在受けられるクエストがない。
 0x5b7630	?	4	This board bears postings for available jobs. Press the OK button by a mission to accept it.	この掲示板には受けられる仕事が貼り出されている。引き受けるには、仕事の横の「OK」ボタンを押す。
 0x5b7690	sprintf	4	Select the destination you want to teleport to. You can teleport to any pylon you have used. Select the OK button to just stay here.	転送先を選んでください。これまでに使用した転送柱のどれにでも転送できます。ここに留まる場合は、「OK」ボタンを選んでください。
 0x5b7718	internal	1	%s (%d)	
 0x5b7720	?	1	You have accepted this job. You can review its details by consulting your Quest List.	この仕事を引き受けた。詳細はクエスト一覧で確認できる。
 0x5b7778	?	1	The Portal	転移門
-0x5b7784	?	1	Job Board	求人掲示板
+0x5b7784	?	1	Job Board	依頼掲示板
 0x5b7790	draw	1	Your Records	記録
 0x5b77a0	short	1	Journal	日誌
 0x5b77a8	button	1	Special Items	特殊アイテム

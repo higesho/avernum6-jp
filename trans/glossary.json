@@ -2207,7 +2207,7 @@
 },
 {
 "en": "Quickghast",
-"ja": "クイックゴースト",
+"ja": "クイックガスト",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -3530,7 +3530,7 @@
 },
 {
 "en": "Ward of Elements",
-"ja": "元素の守護",
+"ja": "元素の結界",
 "keep": true,
 "cat": "ability",
 "max_bytes": 19
@@ -3603,7 +3603,7 @@
 },
 {
 "en": "Almarian Arms",
-"ja": "アルマリア人の武具店",
+"ja": "アルマリア・アームズ亭",
 "keep": true,
 "cat": "shop"
 },
@@ -4407,8 +4407,8 @@
 },
 {
 "en": "Hall",
-"ja": "市庁舎",
-"keep": false,
+"ja": "ホール",
+"keep": true,
 "cat": "term in text"
 },
 {
@@ -4802,7 +4802,7 @@
 },
 {
 "en": "Mertis Arms",
-"ja": "メルティス武器店",
+"ja": "メルティス・アームズ亭",
 "keep": true,
 "cat": "term in text"
 },
@@ -4968,7 +4968,7 @@
 },
 {
 "en": "Portal Fortress",
-"ja": "転移門の要塞",
+"ja": "転移門の城塞",
 "keep": true,
 "cat": "term in text"
 },
@@ -5450,7 +5450,7 @@
 },
 {
 "en": "Ssem",
-"ja": "シューセム",
+"ja": "シュエム",
 "keep": true,
 "cat": "term in text"
 },
@@ -5680,7 +5680,7 @@
 },
 {
 "en": "Vicious Quickghast",
-"ja": "クイックゴースト",
+"ja": "凶悪クイックガスト",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -5708,14 +5708,14 @@
 },
 {
 "en": "Ward of Steel",
-"ja": "鋼鉄の守護",
+"ja": "鋼鉄の結界",
 "keep": true,
 "cat": "ability",
 "max_bytes": 19
 },
 {
 "en": "Ward of Thoughts",
-"ja": "思考の守護",
+"ja": "思考の結界",
 "keep": true,
 "cat": "ability",
 "max_bytes": 19
@@ -6855,7 +6855,7 @@
 },
 {
 "en": "Bulging Wyrmkin",
-"ja": "膨れた大蛇族",
+"ja": "膨れた竜族",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7665,7 +7665,7 @@
 },
 {
 "en": "Crystal Wyrmkin",
-"ja": "水晶の大蛇族",
+"ja": "水晶の竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -7805,7 +7805,7 @@
 },
 {
 "en": "Deadeye Chainmail",
-"ja": "必中の鎖帷子",
+"ja": "百発百中の鎖帷子",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -7895,7 +7895,7 @@
 },
 {
 "en": "Dharmon Arms",
-"ja": "ダーモン武器店",
+"ja": "ダーモン・アームズ亭",
 "keep": true,
 "cat": "shop"
 },
@@ -8117,7 +8117,7 @@
 },
 {
 "en": "Drexa Eyebite",
-"ja": "ドレクサ・バイト",
+"ja": "ドレクサアイバイト",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -9968,7 +9968,7 @@
 },
 {
 "en": "Inferno Wyrmkin",
-"ja": "業火の幼竜",
+"ja": "業火の竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -10672,8 +10672,8 @@
 },
 {
 "en": "Mine S",
-"ja": "鉱山",
-"keep": false,
+"ja": "地雷",
+"keep": true,
 "cat": "object",
 "max_bytes": 19
 },
@@ -11323,7 +11323,7 @@
 },
 {
 "en": "Plate",
-"ja": "板金鎧",
+"ja": "皿",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -11351,7 +11351,7 @@
 },
 {
 "en": "Poila-Tel-Drayssa",
-"ja": "ポイラ・ドレイサ",
+"ja": "ポイラテルドレイサ",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -11568,7 +11568,7 @@
 },
 {
 "en": "Pylon S",
-"ja": "尖塔柱",
+"ja": "転送柱",
 "keep": true,
 "cat": "object",
 "max_bytes": 19
@@ -12152,8 +12152,8 @@
 },
 {
 "en": "Scales",
-"ja": "鱗",
-"keep": false,
+"ja": "秤",
+"keep": true,
 "cat": "item",
 "max_bytes": 25
 },
@@ -12208,7 +12208,7 @@
 },
 {
 "en": "Scourger Kereass",
-"ja": "厄災使いケレアス",
+"ja": "鞭使いケレアス",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -12292,7 +12292,7 @@
 },
 {
 "en": "Scroll - Steelward",
-"ja": "鋼の衛士の巻物",
+"ja": "鋼の結界の巻物",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -12487,7 +12487,7 @@
 },
 {
 "en": "Shaman Dhelarrr",
-"ja": "デラール呪術師",
+"ja": "呪術師デラール",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -12515,7 +12515,7 @@
 },
 {
 "en": "Shaman Kshhh",
-"ja": "クシュー呪術師",
+"ja": "呪術師クシュー",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -12543,7 +12543,7 @@
 },
 {
 "en": "Shaman Torkh",
-"ja": "トルク呪術師",
+"ja": "呪術師トルク",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -13040,7 +13040,7 @@
 },
 {
 "en": "Spitting Wyrmkin",
-"ja": "唾吐く大蛇族",
+"ja": "唾吐く竜族",
 "keep": true,
 "cat": "creature",
 "max_bytes": 19
@@ -13390,7 +13390,7 @@
 },
 {
 "en": "Taramir",
-"ja": "タラミア",
+"ja": "タラミル",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -13481,13 +13481,13 @@
 },
 {
 "en": "The Mertis Arms",
-"ja": "メルティスの武具店",
+"ja": "メルティス・アームズ亭",
 "keep": true,
 "cat": "shop"
 },
 {
 "en": "The Silvar Arms",
-"ja": "シルヴァーの武器屋",
+"ja": "シルヴァー・アームズ亭",
 "keep": true,
 "cat": "shop"
 },
@@ -13687,14 +13687,14 @@
 },
 {
 "en": "Trinket Mage Pryss",
-"ja": "トリンケット魔術師",
+"ja": "細工術師プリス",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
 },
 {
 "en": "Trinket Mage Vizsh",
-"ja": "魔術師ヴィズシュ",
+"ja": "細工術師ヴィズシュ",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -14261,7 +14261,7 @@
 },
 {
 "en": "Young Barghan",
-"ja": "若いバルガ",
+"ja": "若いバルガン",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
